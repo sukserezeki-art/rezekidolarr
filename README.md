@@ -1,0 +1,2 @@
+# rezekidolarr
+Teknologi canggung 
